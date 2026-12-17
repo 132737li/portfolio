@@ -91,6 +91,14 @@ const data = [
     link: "https://132737li.github.io/lionflow-ai/",
     locked: true,
   },
+  {
+    category: "Site de demonstration",
+    title: "Portfolio",
+    desc: "Demonstration de mes projets en un seul espace.",
+    bg: "url(images/portfolio.webp)",
+    link: "https://132737li.github.io/portfolio/",
+    locked: true,
+  },
 ];
 
 const SLIDE_WA = "25776672387"; // ton numéro (pour le bouton « demander l'accès »)

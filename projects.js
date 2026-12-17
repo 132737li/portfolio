@@ -37,7 +37,7 @@ const PROJECTS = [
     },
     tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express"],
     demo: "https://132737li.github.io/Berlly-Boutique/",
-    code: "https://github.com/132737li/Berlly_Boutique",
+    code: "https://github.com/132737li/Berlly-Boutique",
     img: "", bg: "linear-gradient(135deg,#1d2b64,#f8cdda)",
   },
   {
@@ -115,6 +115,17 @@ const PROJECTS = [
     demo: "", code: "",
     img: "", bg: "linear-gradient(135deg,#0b3d2e,#11998e 60%,#38ef7d)",
   },
+  {
+    title: "My portfolio", type: "web",
+    desc: {
+      fr: "Le portfolio de quelques demonstration pour mes projets . ",
+      en: "My portfolio of some demonstration for my projects. ",
+    },
+    tech: ["Node.js","HTML5","CSS","JavaScript","PDF"],
+    demo: "https://132737li.github.io/portfolio/",
+    code: "https://github.com/132737li/portfolio/",
+    img: "", bg: "linear-gradient(135deg,#0b3d2e,#11998e 60%,#38ef7d)",
+  }
 ];
 
 const PROJECTS_WA = "25776672387"; // ton numéro (bouton « demander l'accès »)
